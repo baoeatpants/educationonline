@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Máy tính tuổi</title>
+</head>
+
+<body>
+    <h1>Máy tính tuổi thông minh</h1>
+
+    <p>Vui lòng nhập tuổi của m</p>
+
+    <input type="number" id="tuoi">
+
+    <button onclick="tinhTuoi()">Tính tuổi</button>
+
+    <h2 id="ketqua"></h2>
+     <script>
+        function tinhTuoi() {
+            let tuoi = document.getElementById("tuoi").value;
+
+            document.getElementById("ketqua").innerHTML =
+            "Mày: " + tuoi + " tuổi";
+        }
+    </script>
+</body>
+</html>
